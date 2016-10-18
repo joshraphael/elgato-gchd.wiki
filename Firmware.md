@@ -66,7 +66,8 @@ website: https://www.elgato.com/en/game-capture-hd-support
        Linux distros.
 
 3. Once the tools are installed, mount .dmg file.
-   For method A:
+
+### Method A
 
    3A.1. Uncompress Elgato Game Capture HD Mac OS X drivers:
 
@@ -81,7 +82,7 @@ website: https://www.elgato.com/en/game-capture-hd-support
     mount -o loop -t hfsplus gchdm_203_970.dmg.img /tmp/dmg
     ```
 
-   For method B:
+### Method B
 
    3B.1 Mount the HFS+ image directly. Root permission not required.
     ```
