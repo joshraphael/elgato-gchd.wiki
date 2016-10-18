@@ -69,33 +69,34 @@ website: https://www.elgato.com/en/game-capture-hd-support
 
    **Method A**
 
-       3A.1. Uncompress Elgato Game Capture HD Mac OS X drivers:
+      3A.1. Uncompress Elgato Game Capture HD Mac OS X drivers:
 
-       ```
-       dmg2img gchdm_203_970.dmg -o gchdm_203_970.dmg.img
-       ```
+      ```
+      dmg2img gchdm_203_970.dmg -o gchdm_203_970.dmg.img
+      ```
 
-       3A.2. Mount the uncompressed HFS+ image with root permissions:
+      3A.2. Mount the uncompressed HFS+ image with root permissions:
 
-        ```
-        mkdir /tmp/dmg
-        mount -o loop -t hfsplus gchdm_203_970.dmg.img /tmp/dmg
-        ```
+      ```
+      mkdir /tmp/dmg
+      mount -o loop -t hfsplus gchdm_203_970.dmg.img /tmp/dmg
+      ```
 
    **Method B**
 
-       3B.1 Mount the HFS+ image directly. Root permissions are not required.
-       ```
-       mkdir /tmp/dmg
-       darling-dmg gchdm_203_970.dmg /tmp/dmg
-       ```
+      3B.1 Mount the HFS+ image directly. Root permissions are not required.
+
+      ```
+      mkdir /tmp/dmg
+      darling-dmg gchdm_203_970.dmg /tmp/dmg
+      ```
 
 4. Copy `mb86h57_h58_idle.bin`, `mb86h57_h58_enc_h.bin`,
    `mb86m01_assp_nsec_idle.bin`, and `mb86m01_assp_nsec_enc_h.bin`
    from `/tmp/dmg/Game\ Capture\ HD.app/Contents/Resources/Firmware/Beddo/`.
 
 5. Place the firmware files either in `/usr/lib/firmware/gchd` or
-`/usr/local/lib/firmware/gchd` folder. You might need root permissions.
+   `/usr/local/lib/firmware/gchd` folder. You might need root permissions.
 
 **Note**: for testing purposes, you can also place the firmware files in the
 same directory, where the compiled executable `gchd` is located.
