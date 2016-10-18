@@ -55,9 +55,11 @@ website: https://www.elgato.com/en/game-capture-hd-support
 
 2. Install the tools to loopback mount the `gchd_*.dmg` file.
    There are two ways to do this:
+
     A) Using `dmg2img` and `hfsprogs`. These tools currently don't work
        properly on .dmg files create on later versions of OSX. So you will
        want to make sure you get the 2.0.3 version of the driver for this.
+
     B) Install `darling-dmg` from https://github.com/darlinghq/darling-dmg
        and use it to do this step. This is a much better method, but
        darling-dmg isn't currently available as a package for most
