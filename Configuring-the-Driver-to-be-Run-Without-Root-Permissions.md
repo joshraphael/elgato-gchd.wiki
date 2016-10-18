@@ -1,6 +1,6 @@
 It is possible to configure the Elgato Game Capture HD device to run without root permissions. To do so you must configure [UDEV](https://en.wikipedia.org/wiki/Udev).
 
-To do so, there is a [file] named 55-elgato-game-capture.rules included in the udev-rules directory of the driver.
+To do so, there is a [file](https://github.com/tolga9009/elgato-gchd/blob/dev/udev-rules/55-elgato-game-capture.rules) named 55-elgato-game-capture.rules included in the udev-rules directory of the driver.
 
 To set up non-root access:
 
