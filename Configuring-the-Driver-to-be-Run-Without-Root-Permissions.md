@@ -33,6 +33,6 @@ To set up non-root access:
    newgrp video
    newgrp
    ```
-   To use it without logging out. The 2nd `newgrp` is necessary to prevent all files the user creates till they log out from belonging to group video.
+   To use it without logging out. The 2nd `newgrp` is necessary to prevent all files the user creates until they log out from belonging to group video.
 
 
