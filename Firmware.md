@@ -16,7 +16,7 @@ don't need to manually extract the firmware files.
    https://www.elgato.com/en/game-capture-hd-support
 
    Game Capture 3.2 is known to work. You will not need the hardware driver,
-   just the Game Capture software (which is a much bigger download)
+   just the Game Capture software (which is a much bigger download).
 
 2. Make sure p7zip is installed on your Linux box. On Debian based systems
    this can be achieved with the following command (as root).
@@ -25,21 +25,20 @@ don't need to manually extract the firmware files.
    apt-get install p7zip-full
    ```
 
-3. Copy/Move the GameCapture*.msi file to the
-   firmware_extract directory in this tree.
+3. Copy/Move the GameCapture*.msi file to the `firmware_extract` directory found in your downloaded driver.
 
-4. Change directory to firmware_extract and then run:
+4. Change your current directory to the `firmware_extract` directory and then run:
 
     ```
     ./extract_firmware_windows
     ```
 
-    This will create a "Firmware.tgz" file.
+    This will create a `Firmware.tgz` file.
 
-5. Change directory to either /usr/lib/firmware or /usr/local/lib/firmware
+5. Change your current directory to either `/usr/lib/firmware` or `/usr/local/lib/firmware`
    You may need to be root.
 
-6. Untar Firmware.tgz from one of those directories. You will probably
+6. Untar `Firmware.tgz` while in one of these two directories. You will probably
     need to be root.
 
     ```
@@ -51,10 +50,10 @@ don't need to manually extract the firmware files.
 
 ## Getting Firmware from Macintosh Driver
 
-1. Download Elgato Game Capture HD Mac OS X driver version 2.0.3 from official
+1. Download the Elgato Game Capture HD Mac OS X driver version 2.0.3 from the Elgato official
 website: https://www.elgato.com/en/game-capture-hd-support
 
-2. Install the tools to loopback mount the gchd_*.dmg file.
+2. Install the tools to loopback mount the `gchd_*.dmg` file.
    There are two ways to do this:
     A) Using `dmg2img` and `hfsprogs`. These tools currently don't work
        properly on .dmg files create on later versions of OSX. So you will
