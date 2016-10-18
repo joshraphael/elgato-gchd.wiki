@@ -9,7 +9,7 @@ don't need to manually extract the firmware files.
 
 ## Getting Firmware from Windows "Game Capture" software
 
-**Note: Currently these instructions only work currently for the development version of the driver. If you are not using the development version of the driver skip to getting the firmware from the [Macintosh Driver](#getting-firmware-from-macintosh-driver).**
+**Note: Currently these instructions only work currently for the development version of the driver. If you are not using the development version of the driver, [get the firmware from the Macintosh Driver](#getting-firmware-from-macintosh-driver).**
 
 1. Download Game Capture from:
 
