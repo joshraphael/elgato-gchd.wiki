@@ -69,13 +69,13 @@ website: https://www.elgato.com/en/game-capture-hd-support
 
 #### Method A
 
-   3A.1. Uncompress Elgato Game Capture HD Mac OS X drivers:
+   3.1. Uncompress Elgato Game Capture HD Mac OS X drivers:
 
     ```
     dmg2img gchdm_203_970.dmg -o gchdm_203_970.dmg.img
     ```
 
-   3A.2 Mount the uncompressed HFS+ image with root permissions:
+   3.2. Mount the uncompressed HFS+ image with root permissions:
 
     ```
     mkdir /tmp/dmg
@@ -84,7 +84,7 @@ website: https://www.elgato.com/en/game-capture-hd-support
 
 #### Method B
 
-   3B.1 Mount the HFS+ image directly. Root permission not required.
+   3.1 Mount the HFS+ image directly. Root permission not required.
     ```
     mkdir /tmp/dmg
     darling-dmg gchdm_203_970.dmg /tmp/dmg
