@@ -54,7 +54,7 @@ This will list interfaces that Wireshark can capture on. There should be some in
 Example for HDMI:
 
   ```
-  sudo gchd -is hdmi
+  sudo gchd -i hdmi
   ```
 
 7. Start your application that reads from the fifo.
