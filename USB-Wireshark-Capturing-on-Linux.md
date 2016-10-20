@@ -50,6 +50,7 @@ This will list interfaces that Wireshark can capture on. There should be some in
 
 5. Plug the USB cable for the device back in, make sure you don't change the usb port from what it was plugged into before.
 6. Run gchd in the other window. Specify any command line options necessary for the capture. I do recommend you specify the input source to avoid autodetect issues.
+
 Example for HDMI:
 
   ```
