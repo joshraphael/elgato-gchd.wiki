@@ -36,20 +36,26 @@ This will list interfaces that Wireshark can capture on. There should be some in
 
 1. Open up two console windows or tabs. One for tshark, the other for running gchd, and another. If you use an application for reading from a fifo, such as OBS, vlc, ffmpeg, make sure that application is prepped to open the fifo.
 2. Identify what bus your device is on with:
+
   ```
   lsusb | grep -i Elgato
   ```
+
 3. Unplug the USB cable from the device. 
 4. Run the following command, substituting for usbmon1 the appropriate usbmonX that matches the devices bus. 
+
   ```
   sudo tshark -i usbmon1 -w mycapture.pcap
   ```
+
 5. Plug the USB cable for the device back in, make sure you don't change the usb port from what it was plugged into before.
 6. Run gchd in the other window. Specify any command line options necessary for the capture. I do recommend you specify the input source to avoid autodetect issues.
 Example for HDMI:
+
   ```
   sudo gchd -is hdmi
   ```
+
 7. Start your application that reads from the fifo.
 8. Capture for a few seconds.
 9. Shutdown the capture. ctrl-c the console running gchd, then ctrl-c the console running tshark.
