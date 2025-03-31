@@ -3,7 +3,7 @@ Current Known issues:
 * no continous autodetect (the Elgato stays at the resolution, it first auto-detected, even if the input source changes resolution)
 * colorspace doesn't get auto-detected. Forcing colorspaces works though.
 
-If you find more probles and want to add them to this page, please do it in the following format at the end of the page. Your reports will be merged into the Current Known issues, and resolved issues over time will be deleted.
+If you find more problems and want to add them to this page, please do it in the following format at the end of the page. Your reports will be merged into the Current Known issues, and resolved issues over time will be deleted.
 
 Tested with 0x004e GCHD1 by tolga9009 (commit d179c2c):
 * Problem #!
